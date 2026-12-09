@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chino's Tattoo Studio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2746%27 fill=%27%23FF5DB1%27/%3E%3Ctext x=%2750%27 y=%2768%27 font-size=%2754%27 text-anchor=%27middle%27 font-family=%27Georgia%27 fill=%27%231A0E16%27%3EC%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Walk through Chino's Tattoo Studio in 3D, browse the flash wall and get Phil inked.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&amp;family=Shrikhand&amp;family=Pinyon+Script&amp;family=Permanent+Marker&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#1A0E16}
+.p{position:absolute;left:0;top:0;box-sizing:border-box}
+.g{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}
+.w3{transform-style:preserve-3d}
+.pave{background-image:linear-gradient(rgba(0,0,0,.14) 2px, transparent 2px),linear-gradient(90deg, rgba(0,0,0,.14) 2px, transparent 2px);background-size:72px 72px}
+.brick{background-image:linear-gradient(rgba(0,0,0,.13) 2px, transparent 2px),linear-gradient(90deg, rgba(0,0,0,.10) 2px, transparent 2px);background-size:100% 22px, 52px 44px}
+.psych-dark{background:repeating-radial-gradient(circle at 50% 28%, #B5196A 0 10px, #E0308A 10px 18px, #8E1450 18px 23px)}
+.checker{background:repeating-conic-gradient(#141414 0 25%, #FFFFFF 0 50%);background-size:24px 24px}
+.sheen{background:linear-gradient(115deg, rgba(255,255,255,.26) 0 6%, transparent 6% 17%, rgba(255,255,255,.14) 17% 21%, transparent 21%)}
+.swing{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d;transform-origin:0 0;animation:swing 4.5s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotateZ(-2.5deg)}50%{transform:rotateZ(2.5deg)}}
+.flicker{animation:flicker 7s infinite}
+@keyframes flicker{0%,18%,22%,25%,53%,57%,100%{opacity:1}20%,24%,55%{opacity:.45}}
+.hot:hover{filter:brightness(1.15)}
+.tb{transition:transform .15s ease, filter .15s ease}
+.tb:hover{transform:translateY(-2px);filter:brightness(1.3)}
+.tb:active{transform:scale(.94)}
+.stage:focus-visible{outline:3px solid #FF8FC4;outline-offset:-3px}
+button:focus-visible{outline:3px solid #FF8FC4;outline-offset:3px}
+@keyframes buzz{0%{transform:translate3d(0,0,0)}25%{transform:translate3d(.8px,-.8px,.5px)}50%{transform:translate3d(-.6px,.6px,0)}75%{transform:translate3d(.5px,.4px,-.5px)}100%{transform:translate3d(0,0,0)}}
+@keyframes camflash{0%{opacity:1}100%{opacity:0}}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,-8px)}100%{opacity:1;transform:translate(-50%,0)}}
+@media (prefers-reduced-motion: reduce){.swing,.flicker{animation:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="vendor/preact.umd.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
